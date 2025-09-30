@@ -1,0 +1,7 @@
+models\Mahasiswa.class
+main\PerpustakaanJava.class
+models\Majalah.class
+models\Buku.class
+models\Skripsi.class
+models\ItemPerpustakaan.class
+interfaces\Peminjaman.class
